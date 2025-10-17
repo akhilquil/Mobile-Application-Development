@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Abhi" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.DwellingImplementation" parent="android:Theme.Material.Light.NoActionBar" />
+
+    <style name="Theme.TipCalculaor" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
